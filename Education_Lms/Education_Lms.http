@@ -1,0 +1,6 @@
+@Education_Lms_HostAddress = http://localhost:5188
+
+GET {{Education_Lms_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
